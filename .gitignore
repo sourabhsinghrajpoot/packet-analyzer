@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+Debug/
+Release/
+*.exe
+*.o
+*.obj
+*.lib
+*.a
+
+# IDE files
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.swp
+*.swo
+*~
+tempCodeRunnerFile.py
+
+# Output files (keep test files)
+output.pcap
+*.log
